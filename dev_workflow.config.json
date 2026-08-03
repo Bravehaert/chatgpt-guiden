@@ -1,0 +1,16 @@
+﻿{
+    "expected_remote":  "Bravehaert/chatgpt-guiden",
+    "codex_review_enabled":  false,
+    "max_fix_rounds":  2,
+    "docs_only_first_run":  true,
+    "protected_symbols":  [
+                              "REPLACE_ME_WITH_A_REAL_PROTECTED_SYMBOL_FOR_THIS_REPO"
+                          ],
+    "protected_paths":  [
+                            ".env"
+                        ],
+    "protected_compound_rules":  [
+
+                                 ],
+    "test_command":  ""
+}
